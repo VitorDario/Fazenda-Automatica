@@ -24,8 +24,3 @@ Comecei pela parte de criação de gado.
 ## Observação importante
 
 Os cálculos de capacidade de pastagem e manejo usados aqui são apenas estimativas para estudo. Não substituem a recomendação de um profissional da área.
-
-## Próximos passos
-
-Continuar adicionando funcionalidades aos poucos e ir melhorando a estrutura do código conforme for aprendendo mais Python.
-
