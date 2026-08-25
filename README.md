@@ -13,8 +13,6 @@ Comecei pela parte de criação de gado.
 - Cálculo da quantidade de piquetes e da área aproximada de cada um
 
 ## Em desenvolvimento
-
-- Controle de vacinas
 - Consulta de animais
 - Controle de reprodução e estimativa de nascimento de bezerros
 - Administração de cavalos
